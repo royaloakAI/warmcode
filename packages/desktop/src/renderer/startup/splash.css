@@ -1,0 +1,51 @@
+[data-component="first-launch-splash"],
+[data-component="startup-splash"] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101116;
+}
+
+[data-component="first-launch-splash"]::before,
+[data-component="startup-splash"]::before {
+  content: "";
+  position: absolute;
+  inset: -8%;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--warm-wallpaper);
+  background-size: cover;
+  background-position: var(--warm-position);
+  filter: brightness(var(--warm-brightness)) saturate(var(--warm-saturation)) contrast(var(--warm-contrast));
+}
+
+[data-component="first-launch-splash"]::after,
+[data-component="startup-splash"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: rgb(6 8 14 / var(--warm-dim, .3));
+}
+
+.warmcode-splash-brand { animation: first-launch-wordmark-draw 650ms ease-out both; }
+
+[data-component="first-launch-splash"][data-drawing="pending"] .warmcode-splash-brand {
+  animation-play-state: paused;
+}
+
+@keyframes first-launch-wordmark-draw {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .warmcode-splash-brand { animation-duration: 0.01ms; }
+}
