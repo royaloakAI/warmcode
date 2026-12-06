@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "vercel-labs/skills/find-skills",
+    "source": "vercel-labs/skills",
+    "skillId": "find-skills",
+    "name": "find-skills",
+    "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express…",
+    "installs": 4680518
+  },
+  {
+    "id": "mattpocock/skills/setup-matt-pocock-skills",
+    "source": "mattpocock/skills",
+    "skillId": "setup-matt-pocock-skills",
+    "name": "setup-matt-pocock-skills",
+    "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the…",
+    "installs": 1224404
+  },
+  {
+    "id": "101-skills/superpowers/ai-video-generation",
+    "source": "101-skills/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 1122659
+  },
+  {
+    "id": "skills-shell/superpowers/ai-video-generation",
+    "source": "skills-shell/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 925926
+  },
+  {
+    "id": "qu-skills/superpowers/ai-video-generation",
+    "source": "qu-skills/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 906766
+  },
+  {
+    "id": "bankai-skills/superpowers/ai-video-generation",
+    "source": "bankai-skills/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 685881
+  },
+  {
+    "id": "vercel-labs/agent-skills/web-design-guidelines",
+    "source": "vercel-labs/agent-skills",
+    "skillId": "web-design-guidelines",
+    "name": "web-design-guidelines",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site…",
+    "installs": 945552
+  },
+  {
+    "id": "anthropics/skills/frontend-design",
+    "source": "anthropics/skills",
+    "skillId": "frontend-design",
+    "name": "frontend-design",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making…",
+    "installs": 1210537
+  },
+  {
+    "id": "designed-by-ai/skills/design-mobile-apps",
+    "source": "designed-by-ai/skills",
+    "skillId": "design-mobile-apps",
+    "name": "design-mobile-apps",
+    "description": "Design mobile app screens with Sleek, edit Sleek projects, and implement their designs in React Native or HTML.",
+    "installs": 1826296
+  },
+  {
+    "id": "mattpocock/skills/codebase-design",
+    "source": "mattpocock/skills",
+    "skillId": "codebase-design",
+    "name": "codebase-design",
+    "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a…",
+    "installs": 1036657
+  },
+  {
+    "id": "leonxlnx/taste-skill/design-taste-frontend",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "design-taste-frontend",
+    "name": "design-taste-frontend",
+    "description": "tasteskill v2, the anti-slop frontend skill. Art direction for websites, distilled from a study of 247 curated gallery sites (One Page Love, Awwwards Sites of…",
+    "installs": 865689
+  },
+  {
+    "id": "anthropics/skills/canvas-design",
+    "source": "anthropics/skills",
+    "skillId": "canvas-design",
+    "name": "canvas-design",
+    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art,…",
+    "installs": 146798
+  },
+  {
+    "id": "leonxlnx/taste-skill/imagegen-frontend-web",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "imagegen-frontend-web",
+    "name": "imagegen-frontend-web",
+    "description": "Moved to github.com/Leonxlnx/imagegen-skills. Runs only when called by name.",
+    "installs": 380190
+  },
+  {
+    "id": "leonxlnx/taste-skill/imagegen-frontend-mobile",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "imagegen-frontend-mobile",
+    "name": "imagegen-frontend-mobile",
+    "description": "Moved to github.com/Leonxlnx/imagegen-skills. Runs only when called by name.",
+    "installs": 373841
+  },
+  {
+    "id": "leonxlnx/taste-skill/design-taste-frontend-v1",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "design-taste-frontend-v1",
+    "name": "design-taste-frontend-v1",
+    "description": "The original taste-skill v1, kept for projects that depend on its exact behaviour. Opt-in: it runs only when called by name.",
+    "installs": 330427
+  },
+  {
+    "id": "vercel-labs/agent-eval/frontend-design",
+    "source": "vercel-labs/agent-eval",
+    "skillId": "frontend-design",
+    "name": "frontend-design",
+    "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts,…",
+    "installs": 2426
+  },
+  {
+    "id": "vercel-labs/agent-skills/vercel-react-best-practices",
+    "source": "vercel-labs/agent-skills",
+    "skillId": "vercel-react-best-practices",
+    "name": "vercel-react-best-practices",
+    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js…",
+    "installs": 962314
+  },
+  {
+    "id": "vercel-labs/agent-skills/vercel-react-native-skills",
+    "source": "vercel-labs/agent-skills",
+    "skillId": "vercel-react-native-skills",
+    "name": "vercel-react-native-skills",
+    "description": "React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing…",
+    "installs": 301174
+  },
+  {
+    "id": "vercel-labs/agent-skills/vercel-react-view-transitions",
+    "source": "vercel-labs/agent-skills",
+    "skillId": "vercel-react-view-transitions",
+    "name": "vercel-react-view-transitions",
+    "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view…",
+    "installs": 215293
+  },
+  {
+    "id": "vercel-labs/json-render/react",
+    "source": "vercel-labs/json-render",
+    "skillId": "react",
+    "name": "react",
+    "description": "React renderer for json-render that turns JSON specs into React components. Use when working with @json-render/react, building React UIs from JSON, creating…",
+    "installs": 22082
+  },
+  {
+    "id": "google-labs-code/stitch-skills/reactcomponents",
+    "source": "google-labs-code/stitch-skills",
+    "skillId": "reactcomponents",
+    "name": "react:components",
+    "description": "Converts Stitch designs into modular Vite and React components using system-level networking and AST-based validation.",
+    "installs": 50432
+  },
+  {
+    "id": "callstackincubator/agent-skills/react-native-best-practices",
+    "source": "callstackincubator/agent-skills",
+    "skillId": "react-native-best-practices",
+    "name": "react-native-best-practices",
+    "description": "Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. Applies to tasks involving…",
+    "installs": 34867
+  },
+  {
+    "id": "wshobson/agents/typescript-advanced-types",
+    "source": "wshobson/agents",
+    "skillId": "typescript-advanced-types",
+    "name": "typescript-advanced-types",
+    "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe…",
+    "installs": 104486
+  },
+  {
+    "id": "github/awesome-copilot/javascript-typescript-jest",
+    "source": "github/awesome-copilot",
+    "skillId": "javascript-typescript-jest",
+    "name": "javascript-typescript-jest",
+    "description": "Best practices for writing JavaScript/TypeScript tests using Jest, including mocking strategies, test structure, and common patterns.",
+    "installs": 14789
+  },
+  {
+    "id": "github/awesome-copilot/typescript-mcp-server-generator",
+    "source": "github/awesome-copilot",
+    "skillId": "typescript-mcp-server-generator",
+    "name": "typescript-mcp-server-generator",
+    "description": "Use this skill when the user wants to create a new Model Context Protocol (MCP) server in TypeScript or Node.js. Also use it to expose TypeScript code, an API,…",
+    "installs": 12152
+  },
+  {
+    "id": "langchain-ai/langchain-skills/langgraph-typescript-quickstart",
+    "source": "langchain-ai/langchain-skills",
+    "skillId": "langgraph-typescript-quickstart",
+    "name": "langgraph-typescript-quickstart",
+    "description": "Retired skill, replaced by `langchain-build-agent`. Use for starting a new LangGraph app in TypeScript: it tells you to switch to `langchain-build-agent`.",
+    "installs": 5995
+  },
+  {
+    "id": "langchain-ai/langchain-skills/langchain-typescript-quickstart",
+    "source": "langchain-ai/langchain-skills",
+    "skillId": "langchain-typescript-quickstart",
+    "name": "langchain-typescript-quickstart",
+    "description": "Retired skill, replaced by `langchain-build-agent`. Use for starting a new LangChain agent in TypeScript: it tells you to switch to `langchain-build-agent`.",
+    "installs": 5941
+  },
+  {
+    "id": "langchain-ai/langchain-skills/deepagents-typescript-quickstart",
+    "source": "langchain-ai/langchain-skills",
+    "skillId": "deepagents-typescript-quickstart",
+    "name": "deepagents-typescript-quickstart",
+    "description": "Retired skill, replaced by `langchain-build-agent`. Use for starting a new Deep Agents project in TypeScript: it tells you to switch to `langchain-build-agent`.",
+    "installs": 5902
+  },
+  {
+    "id": "microsoft/azure-skills/python-appservice-deploy",
+    "source": "microsoft/azure-skills",
+    "skillId": "python-appservice-deploy",
+    "name": "python-appservice-deploy",
+    "description": "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \"Flask App Service\", \"Django App Service\", \"FastAPI App Service\", \"deploy Python to…",
+    "installs": 475510
+  },
+  {
+    "id": "github/awesome-copilot/python-mcp-server-generator",
+    "source": "github/awesome-copilot",
+    "skillId": "python-mcp-server-generator",
+    "name": "python-mcp-server-generator",
+    "description": "Use this skill when the user wants to create a new Model Context Protocol (MCP) server in Python. Also use it to expose Python functions, an API, or a database…",
+    "installs": 10578
+  },
+  {
+    "id": "github/awesome-copilot/dataverse-python-production-code",
+    "source": "github/awesome-copilot",
+    "skillId": "dataverse-python-production-code",
+    "name": "dataverse-python-production-code",
+    "description": "Generate production-ready Python code using Dataverse SDK with error handling, optimization, and best practices",
+    "installs": 9849
+  },
+  {
+    "id": "aws/agent-toolkit-for-aws/aws-sdk-python-usage",
+    "source": "aws/agent-toolkit-for-aws",
+    "skillId": "aws-sdk-python-usage",
+    "name": "aws-sdk-python-usage",
+    "description": "AWS SDK for Python (boto3/botocore) development patterns. You MUST use this skill when writing Python code that uses AWS services via boto3 or botocore. This…",
+    "installs": 9511
+  },
+  {
+    "id": "github/awesome-copilot/dataverse-python-advanced-patterns",
+    "source": "github/awesome-copilot",
+    "skillId": "dataverse-python-advanced-patterns",
+    "name": "dataverse-python-advanced-patterns",
+    "description": "Generate production code for Dataverse SDK using advanced patterns, error handling, and optimization techniques.",
+    "installs": 9249
+  },
+  {
+    "id": "github/awesome-copilot/dataverse-python-quickstart",
+    "source": "github/awesome-copilot",
+    "skillId": "dataverse-python-quickstart",
+    "name": "dataverse-python-quickstart",
+    "description": "Generate Python SDK setup + CRUD + bulk + paging snippets using official patterns.",
+    "installs": 8747
+  },
+  {
+    "id": "anthropics/skills/webapp-testing",
+    "source": "anthropics/skills",
+    "skillId": "webapp-testing",
+    "name": "webapp-testing",
+    "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing…",
+    "installs": 223604
+  },
+  {
+    "id": "clerk/skills/clerk-testing",
+    "source": "clerk/skills",
+    "skillId": "clerk-testing",
+    "name": "clerk-testing",
+    "description": "E2E testing for Clerk apps. Use with Playwright or Cypress for auth flow tests.",
+    "installs": 50576
+  },
+  {
+    "id": "coreyhaines31/marketingskills/ab-testing",
+    "source": "coreyhaines31/marketingskills",
+    "skillId": "ab-testing",
+    "name": "ab-testing",
+    "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing…",
+    "installs": 100678
+  },
+  {
+    "id": "addyosmani/agent-skills/browser-testing-with-devtools",
+    "source": "addyosmani/agent-skills",
+    "skillId": "browser-testing-with-devtools",
+    "name": "browser-testing-with-devtools",
+    "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture…",
+    "installs": 81976
+  },
+  {
+    "id": "github/awesome-copilot/webapp-testing",
+    "source": "github/awesome-copilot",
+    "skillId": "webapp-testing",
+    "name": "webapp-testing",
+    "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing…",
+    "installs": 12668
+  },
+  {
+    "id": "samber/cc-skills-golang/golang-testing",
+    "source": "samber/cc-skills-golang",
+    "skillId": "golang-testing",
+    "name": "golang-testing",
+    "description": "Production-ready Golang tests — table-driven tests, testify suites and mocks, parallel tests, fuzzing, fixtures, goroutine leak detection with goleak, snapshot…",
+    "installs": 47562
+  },
+  {
+    "id": "prisma/skills/prisma-client-api",
+    "source": "prisma/skills",
+    "skillId": "prisma-client-api",
+    "name": "prisma-client-api",
+    "description": "Prisma Client API reference covering model queries, filters, operators, and client methods. Use when writing database queries, using CRUD operations, filtering…",
+    "installs": 466917
+  },
+  {
+    "id": "anthropics/skills/claude-api",
+    "source": "anthropics/skills",
+    "skillId": "claude-api",
+    "name": "claude-api",
+    "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.\nTRIGGER…",
+    "installs": 87020
+  },
+  {
+    "id": "clerk/skills/clerk-backend-api",
+    "source": "clerk/skills",
+    "skillId": "clerk-backend-api",
+    "name": "clerk-backend-api",
+    "description": "Clerk Backend REST API explorer and executor. Browse tags, inspect endpoint schemas, and execute authenticated requests. Use when listing users, managing…",
+    "installs": 58653
+  },
+  {
+    "id": "intellectronica/agent-skills/notion-api",
+    "source": "intellectronica/agent-skills",
+    "skillId": "notion-api",
+    "name": "notion-api",
+    "description": "This skill provides comprehensive instructions for interacting with the Notion API via REST calls. This skill should be used whenever the user asks to interact…",
+    "installs": 118424
+  },
+  {
+    "id": "addyosmani/agent-skills/api-and-interface-design",
+    "source": "addyosmani/agent-skills",
+    "skillId": "api-and-interface-design",
+    "name": "api-and-interface-design",
+    "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints,…",
+    "installs": 87928
+  },
+  {
+    "id": "heygen-com/hyperframes/waapi",
+    "source": "heygen-com/hyperframes",
+    "skillId": "waapi",
+    "name": "waapi",
+    "description": "Web Animations API adapter patterns for HyperFrames. Use when authoring element.animate() motion, Animation currentTime seeking, document.getAnimations(),…",
+    "installs": 68692
+  },
+  {
+    "id": "wshobson/agents/nodejs-backend-patterns",
+    "source": "wshobson/agents",
+    "skillId": "nodejs-backend-patterns",
+    "name": "nodejs-backend-patterns",
+    "description": "Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration,…",
+    "installs": 51847
+  },
+  {
+    "id": "wshobson/agents/dotnet-backend-patterns",
+    "source": "wshobson/agents",
+    "skillId": "dotnet-backend-patterns",
+    "name": "dotnet-backend-patterns",
+    "description": "Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise applications. Covers async/await, dependency injection,…",
+    "installs": 20277
+  },
+  {
+    "id": "affaan-m/ecc/backend-patterns",
+    "source": "affaan-m/ecc",
+    "skillId": "backend-patterns",
+    "name": "backend-patterns",
+    "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when…",
+    "installs": 18624
+  },
+  {
+    "id": "kotlin/kotlin-agent-skills/kotlin-backend-jpa-entity-mapping",
+    "source": "kotlin/kotlin-agent-skills",
+    "skillId": "kotlin-backend-jpa-entity-mapping",
+    "name": "kotlin-backend-jpa-entity-mapping",
+    "description": "Model Kotlin persistence code correctly for Spring Data JPA and Hibernate. Covers entity design, identity and equality, uniqueness constraints, relationships,…",
+    "installs": 2010
+  },
+  {
+    "id": "langfuse/langfuse/backend-dev-guidelines",
+    "source": "langfuse/langfuse",
+    "skillId": "backend-dev-guidelines",
+    "name": "backend-dev-guidelines",
+    "description": "Build or review Langfuse backend code. Use for tRPC routers, public REST APIs, BullMQ processors, services, middleware, Prisma or ClickHouse access,…",
+    "installs": 1443
+  },
+  {
+    "id": "prisma/skills/prisma-database-setup",
+    "source": "prisma/skills",
+    "skillId": "prisma-database-setup",
+    "name": "prisma-database-setup",
+    "description": "Deprecated compatibility name for prisma-orm-setup. Use only when a user or existing integration explicitly invokes prisma-database-setup; otherwise select…",
+    "installs": 464471
+  },
+  {
+    "id": "samber/cc-skills-golang/golang-database",
+    "source": "samber/cc-skills-golang",
+    "skillId": "golang-database",
+    "name": "golang-database",
+    "description": "Comprehensive guide for Go database access — parameterized queries, struct scanning, NULLable columns, transactions, isolation levels, SELECT FOR UPDATE,…",
+    "installs": 44326
+  },
+  {
+    "id": "flutter/agent-plugins/flutter-working-with-databases",
+    "source": "flutter/agent-plugins",
+    "skillId": "flutter-working-with-databases",
+    "name": "flutter-working-with-databases",
+    "description": "Manages local data persistence using SQLite or other database solutions. Use when a Flutter app needs to store, query, or synchronize large amounts of…",
+    "installs": 8434
+  },
+  {
+    "id": "aws/agent-toolkit-for-aws/aws-database",
+    "source": "aws/agent-toolkit-for-aws",
+    "skillId": "aws-database",
+    "name": "aws-database",
+    "description": "Routes any task involving AWS databases — choosing, comparing, recommending, getting started with, or operating a database — to the correct service-specific…",
+    "installs": 7421
+  },
+  {
+    "id": "wshobson/agents/database-migration",
+    "source": "wshobson/agents",
+    "skillId": "database-migration",
+    "name": "database-migration",
+    "description": "Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback procedures. Use when migrating…",
+    "installs": 18758
+  },
+  {
+    "id": "affaan-m/ecc/database-migrations",
+    "source": "affaan-m/ecc",
+    "skillId": "database-migrations",
+    "name": "database-migrations",
+    "description": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills,…",
+    "installs": 14825
+  },
+  {
+    "id": "firebase/agent-skills/firebase-security-rules-auditor",
+    "source": "firebase/agent-skills",
+    "skillId": "firebase-security-rules-auditor",
+    "name": "firebase-security-rules-auditor",
+    "description": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource…",
+    "installs": 158291
+  },
+  {
+    "id": "better-auth/skills/better-auth-security-best-practices",
+    "source": "better-auth/skills",
+    "skillId": "better-auth-security-best-practices",
+    "name": "better-auth-security-best-practices",
+    "description": "Configure rate limiting, manage auth secrets, set up CSRF protection, define trusted origins, secure sessions and cookies, encrypt OAuth tokens, track IP…",
+    "installs": 53888
+  },
+  {
+    "id": "getsentry/skills/security-review",
+    "source": "getsentry/skills",
+    "skillId": "security-review",
+    "name": "security-review",
+    "description": "Security code review for vulnerabilities. Use when asked to \"security review\", \"find vulnerabilities\", \"check for security issues\", \"audit security\", \"OWASP…",
+    "installs": 25999
+  },
+  {
+    "id": "firebase/agent-skills/firestore-security-rules-auditor",
+    "source": "firebase/agent-skills",
+    "skillId": "firestore-security-rules-auditor",
+    "name": "firestore-security-rules-auditor",
+    "description": "A skill to evaluate how secure Firestore security rules are. Use this when Firestore security rules are updated to ensure that the generated rules are…",
+    "installs": 20399
+  },
+  {
+    "id": "addyosmani/agent-skills/security-and-hardening",
+    "source": "addyosmani/agent-skills",
+    "skillId": "security-and-hardening",
+    "name": "security-and-hardening",
+    "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or…",
+    "installs": 98784
+  },
+  {
+    "id": "openai/skills/security-best-practices",
+    "source": "openai/skills",
+    "skillId": "security-best-practices",
+    "name": "security-best-practices",
+    "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best…",
+    "installs": 14196
+  },
+  {
+    "id": "github/awesome-copilot/git-commit",
+    "source": "github/awesome-copilot",
+    "skillId": "git-commit",
+    "name": "git-commit",
+    "description": "Use this skill when the user wants to make a Git commit or split changes into more than one commit. Also use it when the user types \"/commit\" or asks for a…",
+    "installs": 49779
+  },
+  {
+    "id": "mattpocock/skills/git-guardrails-claude-code",
+    "source": "mattpocock/skills",
+    "skillId": "git-guardrails-claude-code",
+    "name": "git-guardrails-claude-code",
+    "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent…",
+    "installs": 607496
+  },
+  {
+    "id": "github/awesome-copilot/github-issues",
+    "source": "github/awesome-copilot",
+    "skillId": "github-issues",
+    "name": "github-issues",
+    "description": "Create, update, and manage GitHub issues using MCP tools. Use this skill when users want to create bug reports, feature requests, or task issues, update…",
+    "installs": 18031
+  },
+  {
+    "id": "obra/superpowers/using-git-worktrees",
+    "source": "obra/superpowers",
+    "skillId": "using-git-worktrees",
+    "name": "using-git-worktrees",
+    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via…",
+    "installs": 254398
+  },
+  {
+    "id": "github/awesome-copilot/create-github-action-workflow-specification",
+    "source": "github/awesome-copilot",
+    "skillId": "create-github-action-workflow-specification",
+    "name": "create-github-action-workflow-specification",
+    "description": "Create a formal specification for an existing GitHub Actions CI/CD workflow, optimized for AI consumption and workflow maintenance.",
+    "installs": 10990
+  },
+  {
+    "id": "github/awesome-copilot/git-flow-branch-creator",
+    "source": "github/awesome-copilot",
+    "skillId": "git-flow-branch-creator",
+    "name": "git-flow-branch-creator",
+    "description": "Intelligent Git Flow branch creator that analyzes git status/diff and creates appropriate branches following the nvie Git Flow branching model.",
+    "installs": 9988
+  },
+  {
+    "id": "github/awesome-copilot/documentation-writer",
+    "source": "github/awesome-copilot",
+    "skillId": "documentation-writer",
+    "name": "documentation-writer",
+    "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure…",
+    "installs": 29161
+  },
+  {
+    "id": "anthropics/knowledge-work-plugins/documentation",
+    "source": "anthropics/knowledge-work-plugins",
+    "skillId": "documentation",
+    "name": "documentation",
+    "description": "Write and maintain technical documentation. Trigger with \"write docs for\", \"document this\", \"create a README\", \"write a runbook\", \"onboarding guide\", or when…",
+    "installs": 11086
+  },
+  {
+    "id": "addyosmani/agent-skills/documentation-and-adrs",
+    "source": "addyosmani/agent-skills",
+    "skillId": "documentation-and-adrs",
+    "name": "documentation-and-adrs",
+    "description": "Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture…",
+    "installs": 88442
+  },
+  {
+    "id": "samber/cc-skills-golang/golang-documentation",
+    "source": "samber/cc-skills-golang",
+    "skillId": "golang-documentation",
+    "name": "golang-documentation",
+    "description": "Comprehensive documentation guide for Golang projects, covering godoc comments, README, CONTRIBUTING, CHANGELOG, Go Playground, Example tests, API docs, and…",
+    "installs": 43494
+  },
+  {
+    "id": "github/awesome-copilot/create-oo-component-documentation",
+    "source": "github/awesome-copilot",
+    "skillId": "create-oo-component-documentation",
+    "name": "create-oo-component-documentation",
+    "description": "Create comprehensive, standardized documentation for object-oriented components following industry best practices and architectural documentation standards.",
+    "installs": 7006
+  },
+  {
+    "id": "github/awesome-copilot/update-oo-component-documentation",
+    "source": "github/awesome-copilot",
+    "skillId": "update-oo-component-documentation",
+    "name": "update-oo-component-documentation",
+    "description": "Update existing object-oriented component documentation following industry best practices and architectural documentation standards.",
+    "installs": 6976
+  },
+  {
+    "id": "flowkit-labs/skills/reddit-automation",
+    "source": "flowkit-labs/skills",
+    "skillId": "reddit-automation",
+    "name": "reddit-automation",
+    "description": "Find Reddit threads where people are genuinely asking for what you offer, then draft short, genuinely helpful replies — disclosing your affiliation honestly…",
+    "installs": 1681585
+  },
+  {
+    "id": "addyosmani/agent-skills/ci-cd-and-automation",
+    "source": "addyosmani/agent-skills",
+    "skillId": "ci-cd-and-automation",
+    "name": "ci-cd-and-automation",
+    "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test…",
+    "installs": 81531
+  },
+  {
+    "id": "anthropics/claude-plugins-official/claude-automation-recommender",
+    "source": "anthropics/claude-plugins-official",
+    "skillId": "claude-automation-recommender",
+    "name": "claude-automation-recommender",
+    "description": "Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations,…",
+    "installs": 13257
+  },
+  {
+    "id": "claude-office-skills/skills/excel-automation",
+    "source": "claude-office-skills/skills",
+    "skillId": "excel-automation",
+    "name": "excel-automation",
+    "description": ">",
+    "installs": 16617
+  },
+  {
+    "id": "wshobson/agents/changelog-automation",
+    "source": "wshobson/agents",
+    "skillId": "changelog-automation",
+    "name": "changelog-automation",
+    "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release…",
+    "installs": 14745
+  },
+  {
+    "id": "claude-office-skills/skills/discord-bot",
+    "source": "claude-office-skills/skills",
+    "skillId": "discord-bot",
+    "name": "discord-bot",
+    "description": "Discord bot development - community management, moderation, notifications, and AI integration",
+    "installs": 5656
+  },
+  {
+    "id": "openclaw/openclaw/discord",
+    "source": "openclaw/openclaw",
+    "skillId": "discord",
+    "name": "discord",
+    "description": "Discord messaging workflows through OpenClaw's message tool.",
+    "installs": 2345
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/discord-bot-architect",
+    "source": "sickn33/agentic-awesome-skills",
+    "skillId": "discord-bot-architect",
+    "name": "discord-bot-architect",
+    "description": "Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive…",
+    "installs": 1843
+  },
+  {
+    "id": "himself65/finance-skills/discord-reader",
+    "source": "himself65/finance-skills",
+    "skillId": "discord-reader",
+    "name": "discord-reader",
+    "description": "Read Discord for financial research through opencli connected to the Discord desktop app: servers, channels, members, recent messages in the active channel,…",
+    "installs": 1659
+  },
+  {
+    "id": "claude-office-skills/skills/telegram-bot",
+    "source": "claude-office-skills/skills",
+    "skillId": "telegram-bot",
+    "name": "telegram-bot",
+    "description": "Telegram bot development - chatbots, notifications, AI assistants, and group automation",
+    "installs": 6781
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/telegram-bot-builder",
+    "source": "sickn33/agentic-awesome-skills",
+    "skillId": "telegram-bot-builder",
+    "name": "telegram-bot-builder",
+    "description": "Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bot architecture, the Telegram Bot API,…",
+    "installs": 3836
+  },
+  {
+    "id": "sickn33/agentic-awesome-skills/telegram-mini-app",
+    "source": "sickn33/agentic-awesome-skills",
+    "skillId": "telegram-mini-app",
+    "name": "telegram-mini-app",
+    "description": "Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the TON ecosystem, Telegram Web App API,…",
+    "installs": 1838
+  },
+  {
+    "id": "himself65/finance-skills/telegram-reader",
+    "source": "himself65/finance-skills",
+    "skillId": "telegram-reader",
+    "name": "telegram-reader",
+    "description": "Read Telegram channels and groups for financial news and market research with the tdl CLI: list chats and channels, find a channel by name, and export recent…",
+    "installs": 1802
+  },
+  {
+    "id": "davila7/claude-code-templates/telegram-bot-builder",
+    "source": "davila7/claude-code-templates",
+    "skillId": "telegram-bot-builder",
+    "name": "Telegram Bot Builder",
+    "description": "This skill should be used when the user asks to \"create a Telegram bot\", \"build a Telegram chatbot\", \"set up a Telegram webhook\", \"add inline keyboards to a…",
+    "installs": 641
+  },
+  {
+    "id": "affaan-m/ecc/docker-patterns",
+    "source": "affaan-m/ecc",
+    "skillId": "docker-patterns",
+    "name": "docker-patterns",
+    "description": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service…",
+    "installs": 17517
+  },
+  {
+    "id": "docker/skills/docker-compose-patterns",
+    "source": "docker/skills",
+    "skillId": "docker-compose-patterns",
+    "name": "docker-compose-patterns",
+    "description": "Use this skill when creating, modifying, or debugging Docker Compose configurations, even if the user just says they need to wire services together, add a…",
+    "installs": 3979
+  },
+  {
+    "id": "docker/skills/docker-build-strategies",
+    "source": "docker/skills",
+    "skillId": "docker-build-strategies",
+    "name": "docker-build-strategies",
+    "description": "Use this skill when writing, reviewing, or optimizing Dockerfiles, even if the user just says their image is too large, their build is slow, or they need to…",
+    "installs": 2925
+  },
+  {
+    "id": "codewithmukesh/dotnet-agent-kit/docker",
+    "source": "codewithmukesh/dotnet-agent-kit",
+    "skillId": "docker",
+    "name": "docker",
+    "description": "Containerizing .NET 10 apps: multi-stage Dockerfile or Dockerfile-less SDK publish (`dotnet publish /t:PublishContainer`), non-root and chiseled images, layer…",
+    "installs": 4219
+  },
+  {
+    "id": "nvidia/skills/tao-run-on-local-docker",
+    "source": "nvidia/skills",
+    "skillId": "tao-run-on-local-docker",
+    "name": "tao-run-on-local-docker",
+    "description": "Local or remote Docker execution for TAO SDK job containers using a Docker daemon with NVIDIA GPU runtime. Use when running TAO jobs on the current machine, a…",
+    "installs": 1596
+  },
+  {
+    "id": "microsoft/azure-skills/azure-ai",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-ai",
+    "name": "azure-ai",
+    "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI…",
+    "installs": 814108
+  },
+  {
+    "id": "microsoft/azure-skills/azure-aigateway",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-aigateway",
+    "name": "azure-aigateway",
+    "description": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI…",
+    "installs": 811074
+  },
+  {
+    "id": "microsoft/azure-skills/airunway-aks-setup",
+    "source": "microsoft/azure-skills",
+    "skillId": "airunway-aks-setup",
+    "name": "airunway-aks-setup",
+    "description": "Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and first…",
+    "installs": 605531
+  },
+  {
+    "id": "magentosh/superpowers/ai-video-generation",
+    "source": "magentosh/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 976228
+  },
+  {
+    "id": "emilkowalski/skills/mobile-native",
+    "source": "emilkowalski/skills",
+    "skillId": "mobile-native",
+    "name": "mobile-native",
+    "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers…",
+    "installs": 180394
+  },
+  {
+    "id": "momentic-ai/skills/momentic-mobile-test",
+    "source": "momentic-ai/skills",
+    "skillId": "momentic-mobile-test",
+    "name": "momentic-mobile-test",
+    "description": "Create, run, and maintain Momentic mobile E2E tests and modules for Android and iOS.",
+    "installs": 54371
+  },
+  {
+    "id": "solana-mobile/solana-mobile-skills/solana-mobile",
+    "source": "solana-mobile/solana-mobile-skills",
+    "skillId": "solana-mobile",
+    "name": "solana-mobile",
+    "description": "Scaffold, configure, and troubleshoot Solana Mobile apps for Android using the solana-mobile CLI, Expo, and React Native. Use when creating a new Solana mobile…",
+    "installs": 15957
+  },
+  {
+    "id": "solana-mobile/solana-mobile-skills/solana-mobile-wallet",
+    "source": "solana-mobile/solana-mobile-skills",
+    "skillId": "solana-mobile-wallet",
+    "name": "solana-mobile-wallet",
+    "description": "Connect Solana wallets and sign or send transactions in React Native Expo apps using Mobile Wallet Adapter and Wallet UI. Use when adding a connect wallet…",
+    "installs": 15952
+  },
+  {
+    "id": "prisma/skills/prisma-cli",
+    "source": "prisma/skills",
+    "skillId": "prisma-cli",
+    "name": "prisma-cli",
+    "description": "Prisma ORM 7 CLI reference for existing Prisma 7 applications or explicitly selected Prisma 7 workflows. Covers prisma init, generate, migrate, db, dev,…",
+    "installs": 463581
+  },
+  {
+    "id": "heygen-com/hyperframes/hyperframes-cli",
+    "source": "heygen-com/hyperframes",
+    "skillId": "hyperframes-cli",
+    "name": "hyperframes-cli",
+    "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+    "installs": 1830055
+  },
+  {
+    "id": "microsoft/playwright-cli/playwright-cli",
+    "source": "microsoft/playwright-cli",
+    "skillId": "playwright-cli",
+    "name": "playwright-cli",
+    "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+    "installs": 237517
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-adk-code",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-adk-code",
+    "name": "google-agents-cli-adk-code",
+    "description": "Writes and fixes ADK agent code in Python, Go, Java, Kotlin and TypeScript: tools, callbacks, state, sub-agents, graph workflows, MCP, Live voice and the ADK…",
+    "installs": 615844
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-deploy",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-deploy",
+    "name": "google-agents-cli-deploy",
+    "description": "Deploys agents with agents-cli to Agent Runtime, Cloud Run or GKE. Use when the user wants to deploy or go to production, add a deployment target or CI/CD, set…",
+    "installs": 614877
+  },
+  {
+    "id": "emilkowalski/skills/animation-performance",
+    "source": "emilkowalski/skills",
+    "skillId": "animation-performance",
+    "name": "animation-performance",
+    "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when…",
+    "installs": 133285
+  },
+  {
+    "id": "greensock/gsap-skills/gsap-performance",
+    "source": "greensock/gsap-skills",
+    "skillId": "gsap-performance",
+    "name": "gsap-performance",
+    "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or…",
+    "installs": 97907
+  },
+  {
+    "id": "addyosmani/web-quality-skills/performance",
+    "source": "addyosmani/web-quality-skills",
+    "skillId": "performance",
+    "name": "performance",
+    "description": "Optimize web performance for faster loading and better user experience. Use when asked to \"speed up my site\", \"optimize performance\", \"reduce load time\", \"fix…",
+    "installs": 48393
+  },
+  {
+    "id": "convex/agent-skills/convex-performance-audit",
+    "source": "convex/agent-skills",
+    "skillId": "convex-performance-audit",
+    "name": "convex-performance-audit",
+    "description": "Audits Convex performance for reads, subscriptions, write contention, and function limits. Use for slow features, insights findings, OCC conflicts, or read…",
+    "installs": 94263
+  },
+  {
+    "id": "addyosmani/agent-skills/performance-optimization",
+    "source": "addyosmani/agent-skills",
+    "skillId": "performance-optimization",
+    "name": "performance-optimization",
+    "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance…",
+    "installs": 90811
+  },
+  {
+    "id": "samber/cc-skills-golang/golang-performance",
+    "source": "samber/cc-skills-golang",
+    "skillId": "golang-performance",
+    "name": "golang-performance",
+    "description": "Golang performance optimization patterns and methodology - if X bottleneck, then apply Y. Covers allocation reduction, CPU efficiency, memory layout, GC…",
+    "installs": 45386
+  },
+  {
+    "id": "addyosmani/web-quality-skills/accessibility",
+    "source": "addyosmani/web-quality-skills",
+    "skillId": "accessibility",
+    "name": "accessibility",
+    "description": "Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to \"improve accessibility\", \"a11y audit\", \"WCAG compliance\", \"screen reader…",
+    "installs": 77651
+  },
+  {
+    "id": "jakubkrehel/skills/better-accessibility",
+    "source": "jakubkrehel/skills",
+    "skillId": "better-accessibility",
+    "name": "better-accessibility",
+    "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+    "installs": 43756
+  },
+  {
+    "id": "flutter/agent-plugins/flutter-improving-accessibility",
+    "source": "flutter/agent-plugins",
+    "skillId": "flutter-improving-accessibility",
+    "name": "flutter-improving-accessibility",
+    "description": "Configures a Flutter app to support assistive technologies like Screen Readers. Use when ensuring an application is usable for people with disabilities.",
+    "installs": 8355
+  },
+  {
+    "id": "microsoft/vscode/accessibility",
+    "source": "microsoft/vscode",
+    "skillId": "accessibility",
+    "name": "accessibility",
+    "description": "Primary accessibility skill for VS Code. REQUIRED for new feature and contribution work, and also applies to updates of existing UI. Covers accessibility help…",
+    "installs": 3210
+  },
+  {
+    "id": "ibelick/ui-skills/fixing-accessibility",
+    "source": "ibelick/ui-skills",
+    "skillId": "fixing-accessibility",
+    "name": "fixing-accessibility",
+    "description": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding…",
+    "installs": 25142
+  },
+  {
+    "id": "anthropics/knowledge-work-plugins/accessibility-review",
+    "source": "anthropics/knowledge-work-plugins",
+    "skillId": "accessibility-review",
+    "name": "accessibility-review",
+    "description": "Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with \"audit accessibility\", \"check a11y\", \"is this accessible?\", or when reviewing a design…",
+    "installs": 4859
+  },
+  {
+    "id": "obra/superpowers/systematic-debugging",
+    "source": "obra/superpowers",
+    "skillId": "systematic-debugging",
+    "name": "systematic-debugging",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+    "installs": 361579
+  },
+  {
+    "id": "addyosmani/agent-skills/debugging-and-error-recovery",
+    "source": "addyosmani/agent-skills",
+    "skillId": "debugging-and-error-recovery",
+    "name": "debugging-and-error-recovery",
+    "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you…",
+    "installs": 87263
+  },
+  {
+    "id": "aws/agent-toolkit-for-aws/debugging-lambda-timeouts",
+    "source": "aws/agent-toolkit-for-aws",
+    "skillId": "debugging-lambda-timeouts",
+    "name": "debugging-lambda-timeouts",
+    "description": "Debugs AWS Lambda function timeout failures by systematically analyzing function configuration, CloudWatch logs and metrics, VPC/networking, cold starts,…",
+    "installs": 7755
+  },
+  {
+    "id": "wshobson/agents/debugging-strategies",
+    "source": "wshobson/agents",
+    "skillId": "debugging-strategies",
+    "name": "debugging-strategies",
+    "description": "Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. Use…",
+    "installs": 14522
+  },
+  {
+    "id": "affaan-m/ecc/agent-introspection-debugging",
+    "source": "affaan-m/ecc",
+    "skillId": "agent-introspection-debugging",
+    "name": "agent-introspection-debugging",
+    "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when an agent run fails…",
+    "installs": 11580
+  },
+  {
+    "id": "wshobson/agents/parallel-debugging",
+    "source": "wshobson/agents",
+    "skillId": "parallel-debugging",
+    "name": "parallel-debugging",
+    "description": "Debug complex issues using competing hypotheses with parallel investigation, evidence collection, and root cause arbitration. Use this skill when debugging…",
+    "installs": 10908
+  },
+  {
+    "id": "vercel/vercel-plugin/access-protected-vercel-deployment",
+    "source": "vercel/vercel-plugin",
+    "skillId": "access-protected-vercel-deployment",
+    "name": "access-protected-vercel-deployment",
+    "description": "Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection. Use when curl, agent-browser, Playwright, or another…",
+    "installs": 2703
+  },
+  {
+    "id": "expo/skills/expo-deployment",
+    "source": "expo/skills",
+    "skillId": "expo-deployment",
+    "name": "expo-deployment",
+    "description": "Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and submit…",
+    "installs": 40179
+  },
+  {
+    "id": "aws/agent-toolkit-for-aws/aws-deployment",
+    "source": "aws/agent-toolkit-for-aws",
+    "skillId": "aws-deployment",
+    "name": "aws-deployment",
+    "description": "Configures CI/CD pipelines using AWS CodePipeline, CodeBuild, CodeDeploy, CodeConnections, and CodeArtifact. Covers CodePipeline V2 (triggers, variables,…",
+    "installs": 7727
+  },
+  {
+    "id": "wshobson/agents/deployment-pipeline-design",
+    "source": "wshobson/agents",
+    "skillId": "deployment-pipeline-design",
+    "name": "deployment-pipeline-design",
+    "description": "Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use this skill when designing zero-downtime deployment…",
+    "installs": 14877
+  },
+  {
+    "id": "affaan-m/ecc/deployment-patterns",
+    "source": "affaan-m/ecc",
+    "skillId": "deployment-patterns",
+    "name": "deployment-patterns",
+    "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web…",
+    "installs": 13955
+  },
+  {
+    "id": "heygen-com/hyperframes/hyperframes",
+    "source": "heygen-com/hyperframes",
+    "skillId": "hyperframes",
+    "name": "hyperframes",
+    "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts,…",
+    "installs": 1799867
+  },
+  {
+    "id": "vercel-labs/agent-browser/agent-browser",
+    "source": "vercel-labs/agent-browser",
+    "skillId": "agent-browser",
+    "name": "agent-browser",
+    "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking…",
+    "installs": 1797318
+  },
+  {
+    "id": "mattpocock/skills/grill-me",
+    "source": "mattpocock/skills",
+    "skillId": "grill-me",
+    "name": "grill-me",
+    "description": "A relentless interview to sharpen a plan or design.",
+    "installs": 1664083
+  },
+  {
+    "id": "mattpocock/skills/grill-with-docs",
+    "source": "mattpocock/skills",
+    "skillId": "grill-with-docs",
+    "name": "grill-with-docs",
+    "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+    "installs": 1416595
+  },
+  {
+    "id": "mattpocock/skills/improve-codebase-architecture",
+    "source": "mattpocock/skills",
+    "skillId": "improve-codebase-architecture",
+    "name": "improve-codebase-architecture",
+    "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+    "installs": 1346158
+  },
+  {
+    "id": "mattpocock/skills/tdd",
+    "source": "mattpocock/skills",
+    "skillId": "tdd",
+    "name": "tdd",
+    "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+    "installs": 1322761
+  },
+  {
+    "id": "mattpocock/skills/grilling",
+    "source": "mattpocock/skills",
+    "skillId": "grilling",
+    "name": "grilling",
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+    "installs": 1225535
+  },
+  {
+    "id": "mattpocock/skills/handoff",
+    "source": "mattpocock/skills",
+    "skillId": "handoff",
+    "name": "handoff",
+    "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+    "installs": 1215097
+  },
+  {
+    "id": "mattpocock/skills/prototype",
+    "source": "mattpocock/skills",
+    "skillId": "prototype",
+    "name": "prototype",
+    "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a…",
+    "installs": 1157840
+  },
+  {
+    "id": "mattpocock/skills/triage",
+    "source": "mattpocock/skills",
+    "skillId": "triage",
+    "name": "triage",
+    "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+    "installs": 1146015
+  },
+  {
+    "id": "101-skills/superpowers/ai-image-generation",
+    "source": "101-skills/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 1119484
+  },
+  {
+    "id": "101-skills/superpowers/twitter-automation",
+    "source": "101-skills/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 1119224
+  },
+  {
+    "id": "101-skills/superpowers/ai-avatar-video",
+    "source": "101-skills/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 1118685
+  },
+  {
+    "id": "mattpocock/skills/domain-modeling",
+    "source": "mattpocock/skills",
+    "skillId": "domain-modeling",
+    "name": "domain-modeling",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+    "installs": 1071961
+  },
+  {
+    "id": "mattpocock/skills/teach",
+    "source": "mattpocock/skills",
+    "skillId": "teach",
+    "name": "teach",
+    "description": "Teach the user a new skill or concept, within this workspace.",
+    "installs": 1023567
+  },
+  {
+    "id": "mattpocock/skills/diagnosing-bugs",
+    "source": "mattpocock/skills",
+    "skillId": "diagnosing-bugs",
+    "name": "diagnosing-bugs",
+    "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+    "installs": 1010276
+  },
+  {
+    "id": "heygen-com/hyperframes/hyperframes-animation",
+    "source": "heygen-com/hyperframes",
+    "skillId": "hyperframes-animation",
+    "name": "hyperframes-animation",
+    "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven…",
+    "installs": 1005893
+  },
+  {
+    "id": "remotion-dev/skills/remotion-best-practices",
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-best-practices",
+    "name": "remotion-best-practices",
+    "description": "Router for all Remotion skills",
+    "installs": 1005319
+  },
+  {
+    "id": "magentosh/superpowers/ai-image-generation",
+    "source": "magentosh/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 977016
+  },
+  {
+    "id": "magentosh/superpowers/ai-avatar-video",
+    "source": "magentosh/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 976034
+  },
+  {
+    "id": "magentosh/superpowers/twitter-automation",
+    "source": "magentosh/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 975950
+  },
+  {
+    "id": "heygen-com/hyperframes/hyperframes-core",
+    "source": "heygen-com/hyperframes",
+    "skillId": "hyperframes-core",
+    "name": "hyperframes-core",
+    "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks,…",
+    "installs": 931562
+  },
+  {
+    "id": "skills-shell/superpowers/ai-image-generation",
+    "source": "skills-shell/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 926100
+  },
+  {
+    "id": "skills-shell/superpowers/twitter-automation",
+    "source": "skills-shell/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 926004
+  },
+  {
+    "id": "skills-shell/superpowers/ai-avatar-video",
+    "source": "skills-shell/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 925519
+  },
+  {
+    "id": "heygen-com/hyperframes/hyperframes-creative",
+    "source": "heygen-com/hyperframes",
+    "skillId": "hyperframes-creative",
+    "name": "hyperframes-creative",
+    "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning,…",
+    "installs": 917612
+  },
+  {
+    "id": "qu-skills/superpowers/twitter-automation",
+    "source": "qu-skills/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 907535
+  },
+  {
+    "id": "qu-skills/superpowers/ai-avatar-video",
+    "source": "qu-skills/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 907382
+  },
+  {
+    "id": "qu-skills/superpowers/ai-image-generation",
+    "source": "qu-skills/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 906713
+  },
+  {
+    "id": "gencraft-labs/skills/ai-music",
+    "source": "gencraft-labs/skills",
+    "skillId": "ai-music",
+    "name": "ai-music",
+    "description": "Generate AI music on RunComfy via the `runcomfy` CLI — a smart router across the music-model catalog. Routes to ElevenLabs AI Music Generation (premium 44.1…",
+    "installs": 857824
+  },
+  {
+    "id": "gencraft-labs/skills/video-edit",
+    "source": "gencraft-labs/skills",
+    "skillId": "video-edit",
+    "name": "video-edit",
+    "description": "Edit existing video on RunComfy — this skill is a smart router that matches the user's intent to the right edit model in the RunComfy catalog. Picks Wan 2.7…",
+    "installs": 856889
+  },
+  {
+    "id": "gencraft-labs/skills/ai-image-generation",
+    "source": "gencraft-labs/skills",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate and edit images on RunComfy via the `runcomfy` CLI — a smart router across the full image-model catalog: FLUX 2 (Klein 9B/4B, Pro, Dev, Flash, Turbo,…",
+    "installs": 856603
+  },
+  {
+    "id": "gencraft-labs/skills/ai-video-generation",
+    "source": "gencraft-labs/skills",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos on RunComfy via the `runcomfy` CLI — a smart router across the full video-model catalog: HappyHorse 1.0 (Arena #1, native in-pass audio),…",
+    "installs": 855663
+  },
+  {
+    "id": "gencraft-labs/skills/image-to-video",
+    "source": "gencraft-labs/skills",
+    "skillId": "image-to-video",
+    "name": "image-to-video",
+    "description": "Animate any still image on RunComfy — this skill is a smart router that matches the user's intent to the right i2v model in the RunComfy catalog. Picks…",
+    "installs": 851224
+  },
+  {
+    "id": "microsoft/azure-skills/microsoft-foundry",
+    "source": "microsoft/azure-skills",
+    "skillId": "microsoft-foundry",
+    "name": "microsoft-foundry",
+    "description": "Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end. USE FOR: foundry, azd ai agent, azd…",
+    "installs": 824754
+  },
+  {
+    "id": "microsoft/azure-skills/azure-diagnostics",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-diagnostics",
+    "name": "azure-diagnostics",
+    "description": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN:…",
+    "installs": 815663
+  },
+  {
+    "id": "microsoft/azure-skills/azure-prepare",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-prepare",
+    "name": "azure-prepare",
+    "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd)…",
+    "installs": 814732
+  },
+  {
+    "id": "microsoft/azure-skills/azure-deploy",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-deploy",
+    "name": "azure-deploy",
+    "description": "Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastructure files. DO NOT use this skill when…",
+    "installs": 813686
+  },
+  {
+    "id": "microsoft/azure-skills/azure-validate",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-validate",
+    "name": "azure-validate",
+    "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity…",
+    "installs": 813386
+  },
+  {
+    "id": "microsoft/azure-skills/azure-storage",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-storage",
+    "name": "azure-storage",
+    "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot,…",
+    "installs": 812515
+  },
+  {
+    "id": "microsoft/azure-skills/azure-compliance",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-compliance",
+    "name": "azure-compliance",
+    "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance…",
+    "installs": 812119
+  },
+  {
+    "id": "microsoft/azure-skills/azure-resource-lookup",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-resource-lookup",
+    "name": "azure-resource-lookup",
+    "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \"list the websites in my subscription\", \"list my web apps\",…",
+    "installs": 811838
+  },
+  {
+    "id": "microsoft/azure-skills/entra-app-registration",
+    "source": "microsoft/azure-skills",
+    "skillId": "entra-app-registration",
+    "name": "entra-app-registration",
+    "description": "Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app registration, register Azure AD app, configure…",
+    "installs": 811700
+  },
+  {
+    "id": "microsoft/azure-skills/azure-kusto",
+    "source": "microsoft/azure-skills",
+    "skillId": "azure-kusto",
+    "name": "azure-kusto",
+    "description": "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database…",
+    "installs": 811542
+  },
+  {
+    "id": "bankai-skills/superpowers/twitter-automation",
+    "source": "bankai-skills/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 685995
+  },
+  {
+    "id": "bankai-skills/superpowers/ai-image-generation",
+    "source": "bankai-skills/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 685956
+  },
+  {
+    "id": "bankai-skills/superpowers/ai-avatar-video",
+    "source": "bankai-skills/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 685832
+  },
+  {
+    "id": "its-a-skill-issue/superpowers/twitter-automation",
+    "source": "its-a-skill-issue/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 650664
+  },
+  {
+    "id": "its-a-skill-issue/superpowers/ai-image-generation",
+    "source": "its-a-skill-issue/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 650612
+  },
+  {
+    "id": "its-a-skill-issue/superpowers/ai-avatar-video",
+    "source": "its-a-skill-issue/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 650421
+  },
+  {
+    "id": "its-a-skill-issue/superpowers/ai-video-generation",
+    "source": "its-a-skill-issue/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 650257
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-publish",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-publish",
+    "name": "google-agents-cli-publish",
+    "description": "Registers deployed agents in Gemini Enterprise and Agent Registry. Use when the user wants to publish the agent to Gemini Enterprise (the Console's Gemini…",
+    "installs": 614687
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-workflow",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-workflow",
+    "name": "google-agents-cli-workflow",
+    "description": "Plans and builds new agents with agents-cli, in ADK or a framework with an agents-cli extension. Use when the user wants to build a new agent, even with no…",
+    "installs": 613164
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-eval",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-eval",
+    "name": "google-agents-cli-eval",
+    "description": "Evaluates agents with agents-cli: eval cases, LLM-judge metrics, scores and the fix loop. Use when the user wants to evaluate or test the agent's answers,…",
+    "installs": 613147
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-scaffold",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-scaffold",
+    "name": "google-agents-cli-scaffold",
+    "description": "Creates, enhances and upgrades agents-cli projects from a framework template. Use when the user wants to scaffold the project for an agent they designed, bring…",
+    "installs": 613003
+  },
+  {
+    "id": "google/agents-cli/google-agents-cli-observability",
+    "source": "google/agents-cli",
+    "skillId": "google-agents-cli-observability",
+    "name": "google-agents-cli-observability",
+    "description": "Traces and monitors agents, ADK or any OpenTelemetry app, locally or on Google Cloud. Use when the user wants traces or logs, token and cost tracking, alerts…",
+    "installs": 612965
+  },
+  {
+    "id": "heygen-com/hyperframes/figma",
+    "source": "heygen-com/hyperframes",
+    "skillId": "figma",
+    "name": "figma",
+    "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not…",
+    "installs": 534562
+  },
+  {
+    "id": "remotion-dev/skills/remotion-render",
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-render",
+    "name": "remotion-render",
+    "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+    "installs": 513964
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/paper-context-resolver",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "paper-context-resolver",
+    "name": "paper-context-resolver",
+    "description": "Rigor Paper Context helper for README-first deep learning repo reproduction. Use only when the README and repository files leave a narrow reproduction-critical…",
+    "installs": 511796
+  },
+  {
+    "id": "larksuite/cli/lark-doc",
+    "source": "larksuite/cli",
+    "skillId": "lark-doc",
+    "name": "lark-doc",
+    "description": "飞书云文档（Docx / Wiki）内容操作：读取、创建、编辑文档，插入或下载图片附件，以及操作思维笔记。用户提供文档 URL/token（包括 doubao.com 的 /docx/、/wiki/）时使用；按 URL 路径/token 而非域名路由；`/page/<token>`…",
+    "installs": 511665
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/repo-intake-and-plan",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "repo-intake-and-plan",
+    "name": "repo-intake-and-plan",
+    "description": "Rigor Intake helper for README-first deep learning repo reproduction. Use when the task is specifically to scan a repository, read the README and common…",
+    "installs": 511414
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/env-and-assets-bootstrap",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "env-and-assets-bootstrap",
+    "name": "env-and-assets-bootstrap",
+    "description": "Rigor Setup skill for README-first deep learning repo reproduction. Use when the task is specifically to prepare a conservative conda-first environment,…",
+    "installs": 510971
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/minimal-run-and-audit",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "minimal-run-and-audit",
+    "name": "minimal-run-and-audit",
+    "description": "Rigor Run skill for README-first deep learning repo reproduction. Use when the task is specifically to capture or normalize evidence from the selected smoke…",
+    "installs": 510875
+  },
+  {
+    "id": "remotion-dev/skills/remotion-create",
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-create",
+    "name": "remotion-create",
+    "description": "Create a new Remotion video",
+    "installs": 510775
+  },
+  {
+    "id": "remotion-dev/skills/remotion-captions",
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-captions",
+    "name": "remotion-captions",
+    "description": "Transcribing, displaying and animating captions",
+    "installs": 510130
+  },
+  {
+    "id": "emilkowalski/skills/emil-design-eng",
+    "source": "emilkowalski/skills",
+    "skillId": "emil-design-eng",
+    "name": "emil-design-eng",
+    "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great.…",
+    "installs": 509615
+  },
+  {
+    "id": "supabase/agent-skills/supabase-postgres-best-practices",
+    "source": "supabase/agent-skills",
+    "skillId": "supabase-postgres-best-practices",
+    "name": "supabase-postgres-best-practices",
+    "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres…",
+    "installs": 509321
+  },
+  {
+    "id": "larksuite/cli/lark-base",
+    "source": "larksuite/cli",
+    "skillId": "lark-base",
+    "name": "lark-base",
+    "description": "飞书多维表格（Base）操作：建表、字段、记录、视图、统计、公式/lookup、表单、仪表盘、应用模式（BaseApp/AppMode 页面与组件）、Workspace 目录、workflow、角色权限、模板中心（多维表格模板分类/列表/搜索）；遇到…",
+    "installs": 508567
+  },
+  {
+    "id": "larksuite/cli/lark-shared",
+    "source": "larksuite/cli",
+    "skillId": "lark-shared",
+    "name": "lark-shared",
+    "description": "Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing…",
+    "installs": 508048
+  },
+  {
+    "id": "beltsh/superpowers/twitter-automation",
+    "source": "beltsh/superpowers",
+    "skillId": "twitter-automation",
+    "name": "twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…",
+    "installs": 507256
+  },
+  {
+    "id": "larksuite/cli/lark-drive",
+    "source": "larksuite/cli",
+    "skillId": "lark-drive",
+    "name": "lark-drive",
+    "description": "飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入。用户需要整理云盘目录、处理云空间资源 URL/token、判断链接类型/真实…",
+    "installs": 505473
+  },
+  {
+    "id": "beltsh/superpowers/ai-video-generation",
+    "source": "beltsh/superpowers",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…",
+    "installs": 505392
+  },
+  {
+    "id": "larksuite/cli/lark-im",
+    "source": "larksuite/cli",
+    "skillId": "lark-im",
+    "name": "lark-im",
+    "description": "飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（Interactive Card）、监听卡片按钮回调（card.action.trigger）。当用户需要发消息、查看或搜索聊天记录、下载聊天中的文件、查看群成…",
+    "installs": 505337
+  },
+  {
+    "id": "beltsh/superpowers/ai-image-generation",
+    "source": "beltsh/superpowers",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…",
+    "installs": 505158
+  },
+  {
+    "id": "beltsh/superpowers/ai-avatar-video",
+    "source": "beltsh/superpowers",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…",
+    "installs": 504699
+  },
+  {
+    "id": "larksuite/cli/lark-sheets",
+    "source": "larksuite/cli",
+    "skillId": "lark-sheets",
+    "name": "lark-sheets",
+    "description": "飞书电子表格：创建和操作电子表格。支持工作表与行列结构（增删/合并/尺寸/隐藏/冻结/分组）、单元格读写（值/公式/样式/批注/单元格图片）、区域复制移动排序填充、查找替换、批量更新，图表、透视表、条件格式、筛选器与筛选视图、下拉列表、迷你图、浮动图片等对象的创建与维护，以及公式校验、历史版本回滚、本地…",
+    "installs": 504604
+  },
+  {
+    "id": "larksuite/cli/lark-wiki",
+    "source": "larksuite/cli",
+    "skillId": "lark-wiki",
+    "name": "lark-wiki",
+    "description": "飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ URL/token…",
+    "installs": 504206
+  },
+  {
+    "id": "larksuite/cli/lark-whiteboard",
+    "source": "larksuite/cli",
+    "skillId": "lark-whiteboard",
+    "name": "lark-whiteboard",
+    "description": "飞书画板：查询和编辑飞书云文档中的画板。支持导出画板为预览图片、导出原始节点结构、使用多种格式更新画板内容。 当用户需要查看画板内容、导出画板图片、编辑画板时使用此 skill。不负责：飞书云文档内容编辑（lark-doc）、文档内嵌电子表格/Base（lark-sheets / lark-base）。",
+    "installs": 502295
+  },
+  {
+    "id": "larksuite/cli/lark-task",
+    "source": "larksuite/cli",
+    "skillId": "lark-task",
+    "name": "lark-task",
+    "description": "飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能体的主页数据、写入智能体任务记录。当用户需要创建待办事项、查看任务列表、跟踪任务进度、管理项目清单或给他人分配任务、为任务上传附件文件、注册注销任务智能体、更新…",
+    "installs": 502173
+  },
+  {
+    "id": "remotion-dev/skills/remotion-markup",
+    "source": "remotion-dev/skills",
+    "skillId": "remotion-markup",
+    "name": "remotion-markup",
+    "description": "Content, animation and effects best practices",
+    "installs": 502103
+  },
+  {
+    "id": "larksuite/cli/lark-calendar",
+    "source": "larksuite/cli",
+    "skillId": "lark-calendar",
+    "name": "lark-calendar",
+    "description": "飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会议室时使用。不负责：查询过去的视频会议记录（走 lark-meeting）、待办任务（走 lark-task）。",
+    "installs": 501131
+  },
+  {
+    "id": "larksuite/cli/lark-mail",
+    "source": "larksuite/cli",
+    "skillId": "lark-mail",
+    "name": "lark-mail",
+    "description": "飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系人、监听新邮件、邮件收信规则等；use for mail/email intent only. Do not use for…",
+    "installs": 499471
+  },
+  {
+    "id": "larksuite/cli/lark-event",
+    "source": "larksuite/cli",
+    "skillId": "lark-event",
+    "name": "lark-event",
+    "description": "Lark/Feishu real-time event listening / subscribing / consuming: stream events as NDJSON via `lark-cli event consume <EventKey>` (covers IM…",
+    "installs": 498817
+  },
+  {
+    "id": "larksuite/cli/lark-contact",
+    "source": "larksuite/cli",
+    "skillId": "lark-contact",
+    "name": "lark-contact",
+    "description": "飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以及按关键词搜索当前用户可见的机器人 / 智能体(agent)。当用户提到一个名字要下一步发消息 / 排日程,或拿到 open_id…",
+    "installs": 498587
+  },
+  {
+    "id": "larksuite/cli/lark-workflow-meeting-summary",
+    "source": "larksuite/cli",
+    "skillId": "lark-workflow-meeting-summary",
+    "name": "lark-workflow-meeting-summary",
+    "description": "会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。",
+    "installs": 497700
+  },
+  {
+    "id": "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "skillId": "ui-ux-pro-max",
+    "name": "ui-ux-pro-max",
+    "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages,…",
+    "installs": 491618
+  },
+  {
+    "id": "vercel-labs/agent-skills/vercel-composition-patterns",
+    "source": "vercel-labs/agent-skills",
+    "skillId": "vercel-composition-patterns",
+    "name": "vercel-composition-patterns",
+    "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing…",
+    "installs": 491058
+  },
+  {
+    "id": "pbakaus/impeccable/impeccable",
+    "source": "pbakaus/impeccable",
+    "skillId": "impeccable",
+    "name": "impeccable",
+    "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites,…",
+    "installs": 460328
+  },
+  {
+    "id": "leonxlnx/taste-skill/high-end-visual-design",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "high-end-visual-design",
+    "name": "high-end-visual-design",
+    "description": "Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion.",
+    "installs": 458949
+  },
+  {
+    "id": "leonxlnx/taste-skill/redesign-existing-projects",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "redesign-existing-projects",
+    "name": "redesign-existing-projects",
+    "description": "Retired: redesigns, restyles and design reviews are part of design-taste-frontend. Runs only when called by name.",
+    "installs": 458838
+  },
+  {
+    "id": "anthropics/skills/skill-creator",
+    "source": "anthropics/skills",
+    "skillId": "skill-creator",
+    "name": "skill-creator",
+    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an…",
+    "installs": 451556
+  },
+  {
+    "id": "prisma/skills/prisma-postgres-setup",
+    "source": "prisma/skills",
+    "skillId": "prisma-postgres-setup",
+    "name": "prisma-postgres-setup",
+    "description": "Obtain or reuse a Prisma Postgres database and connect an application. Use when the user needs a database and has none configured (\"I need a database\", \"add a…",
+    "installs": 450641
+  },
+  {
+    "id": "prisma/skills/prisma-driver-adapter-implementation",
+    "source": "prisma/skills",
+    "skillId": "prisma-driver-adapter-implementation",
+    "name": "prisma-driver-adapter-implementation",
+    "description": "Required reference for Prisma ORM 7 SQL driver adapter work. Use when implementing or modifying adapters, adding database drivers, or touching…",
+    "installs": 450494
+  },
+  {
+    "id": "prisma/skills/prisma-upgrade-v7",
+    "source": "prisma/skills",
+    "skillId": "prisma-upgrade-v7",
+    "name": "prisma-upgrade-v7",
+    "description": "Complete migration guide from Prisma ORM v6 to v7 covering all breaking changes. Use when upgrading Prisma versions, encountering v7 errors, or migrating…",
+    "installs": 450282
+  },
+  {
+    "id": "prisma/skills/prisma-compute",
+    "source": "prisma/skills",
+    "skillId": "prisma-compute",
+    "name": "prisma-compute",
+    "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting a Prisma app, `prisma…",
+    "installs": 445367
+  },
+  {
+    "id": "shadcn-ui/ui/shadcn",
+    "source": "shadcn-ui/ui",
+    "skillId": "shadcn",
+    "name": "shadcn",
+    "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context,…",
+    "installs": 443740
+  },
+  {
+    "id": "uizze/uizze/uizze-ui",
+    "source": "uizze/uizze",
+    "skillId": "uizze-ui",
+    "name": "uizze-ui",
+    "description": "The official Uizze skill for building and improving UI/UX. Work with your project's code and assets, and use uizze.com for real app examples, design systems,…",
+    "installs": 408480
+  },
+  {
+    "id": "heygen-com/hyperframes/talking-head-recut",
+    "source": "heygen-com/hyperframes",
+    "skillId": "talking-head-recut",
+    "name": "talking-head-recut",
+    "description": "Package an existing talking-head / interview / podcast video with timed, designed GRAPHIC OVERLAY cards — kinetic titles, lower-thirds, data callouts, quotes,…",
+    "installs": 408430
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/ai-image-generation",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "ai-image-generation",
+    "name": "ai-image-generation",
+    "description": "Generate and edit images on RunComfy via the `runcomfy` CLI — a smart router across the full image-model catalog: FLUX 2 (Klein 9B/4B, Pro, Dev, Flash, Turbo,…",
+    "installs": 399870
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/ai-video-generation",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "ai-video-generation",
+    "name": "ai-video-generation",
+    "description": "Generate AI videos on RunComfy via the `runcomfy` CLI — a smart router across the full video-model catalog: HappyHorse 1.0 (Arena #1, native in-pass audio),…",
+    "installs": 399671
+  },
+  {
+    "id": "leonxlnx/taste-skill/gpt-taste",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "gpt-taste",
+    "name": "gpt-taste",
+    "description": "Classic skill for GPT and Codex, opt-in: it runs only when called by name. Layout variance, a strict AIDA page structure and GSAP scroll motion.",
+    "installs": 399597
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/runcomfy-cli",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "runcomfy-cli",
+    "name": "runcomfy-cli",
+    "description": "Run any model on RunComfy from the command line. The `runcomfy` CLI is one binary, one auth, hundreds of model endpoints — image generation, image edit, video…",
+    "installs": 396816
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/ai-avatar-video",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "ai-avatar-video",
+    "name": "ai-avatar-video",
+    "description": "Create AI avatar, talking-head, and lip-sync videos on RunComfy via the `runcomfy` CLI. Routes across ByteDance OmniHuman (audio-driven full-body avatar),…",
+    "installs": 396599
+  },
+  {
+    "id": "leonxlnx/taste-skill/stitch-design-taste",
+    "source": "leonxlnx/taste-skill",
+    "skillId": "stitch-design-taste",
+    "name": "stitch-design-taste",
+    "description": "Classic skill for Google Stitch, opt-in: it runs only when called by name. Writes an agent-friendly DESIGN.md with strict type, colour and layout rules.",
+    "installs": 394953
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/elevenlabs-music-generation",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "elevenlabs-music-generation",
+    "name": "elevenlabs-music-generation",
+    "description": "Generate full songs and instrumental tracks with ElevenLabs Music on RunComfy via the `runcomfy` CLI. ElevenLabs Music turns a style description plus…",
+    "installs": 393517
+  },
+  {
+    "id": "prime-skills/runcomfy-agent-skills/ai-music",
+    "source": "prime-skills/runcomfy-agent-skills",
+    "skillId": "ai-music",
+    "name": "ai-music",
+    "description": "Generate AI music on RunComfy via the `runcomfy` CLI — a smart router across the music-model catalog. Routes to ElevenLabs AI Music Generation (premium 44.1…",
+    "installs": 385685
+  },
+  {
+    "id": "supabase/agent-skills/supabase",
+    "source": "supabase/agent-skills",
+    "skillId": "supabase",
+    "name": "supabase",
+    "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client…",
+    "installs": 382970
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/ai-research-explore",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "ai-research-explore",
+    "name": "ai-research-explore",
+    "description": "Rigor Explore compatible skill slug for meaningful and potentially novel deep learning research candidates. Use when the researcher has chosen the task family,…",
+    "installs": 372450
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/ai-research-reproduction",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "ai-research-reproduction",
+    "name": "ai-research-reproduction",
+    "description": "Rigor Reproduce compatible skill slug for README-first deep learning repository reproduction. Use when the user wants an end-to-end, minimal-trustworthy flow…",
+    "installs": 372056
+  },
+  {
+    "id": "lllllllama/rigorpilot-skills/explore-code",
+    "source": "lllllllama/rigorpilot-skills",
+    "skillId": "explore-code",
+    "name": "explore-code",
+    "description": "Rigor Improve implementation leaf skill for auditable candidate implementation in deep learning research repositories. Use when the researcher explicitly…",
+    "installs": 371663
+  }
+]

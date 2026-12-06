@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" style="background-color: var(--background-base)">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- data-sm lets the MetaProvider replace this pre-load title with the app's <Title> tags. -->
+    <title data-sm>WarmCode</title>
+    <link rel="icon" type="image/png" href="./warmcode-icon.png" sizes="96x96" />
+    <meta name="theme-color" content="#F8F7F7" />
+    <script id="oc-theme-preload-script" src="./oc-theme-preload.js"></script>
+  </head>
+  <body class="antialiased overscroll-none text-12-regular overflow-hidden">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="warmcode-wallpaper-a" class="warmcode-wallpaper-layer" aria-hidden="true"></div>
+    <div id="warmcode-wallpaper-b" class="warmcode-wallpaper-layer" aria-hidden="true"></div>
+    <div id="root" class="flex flex-col h-dvh"></div>
+    <script src="./index.tsx" type="module"></script>
+  </body>
+</html>
